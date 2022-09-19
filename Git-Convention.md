@@ -23,3 +23,8 @@ Welcome to the MC2-Team7-Larasy wiki!
 - Main, Develop, Feature 브랜치를 사용한다.
 - Main branch는 배포 버전을 관리하는 용도로 사용한다.
 - Branch명 = `View이름/기능`으로 사용한다.
+
+### Merge
+- 반드시 실행 후, 오류가 없음을 확인 후 Approve한다.
+- 본인을 제외한 1명 이상 Approve시 머지할 수 있다.
+
