@@ -26,5 +26,8 @@ Welcome to the MC2-Team7-Larasy wiki!
 
 ### Merge
 - 반드시 실행 후, 오류가 없음을 확인 후 Approve한다.
-- 본인을 제외한 1명 이상 Approve시 머지할 수 있다.
+- 본인을 제외한 2명 이상 Approve시 머지할 수 있다.
+- 본인의 PR은 본인이 머지시킨다.
+  - 상대방의 코드리뷰 확인을 위해
+- 머지 전, 반드시 최신 develop 브랜치를 pull 받은 후 커밋 후 진행한다.
 
